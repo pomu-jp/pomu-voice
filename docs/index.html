@@ -25,7 +25,7 @@
 <section class="sheet">
 <div class="editbar"><span id="status" role="status">準備中…</span><span id="clock">00:00</span></div>
 <textarea id="pad" aria-label="音声入力した文章" placeholder="話した言葉が、ここに表示されます。" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
-<div class="bottom"><span id="count">0 文字</span><div class="tools"><button class="quiet" id="clear" disabled aria-label="文章をクリア" title="文章をクリア"><svg><use href="#trash"/></svg></button><button class="quiet" id="undo" hidden>元に戻す</button><button id="copy" class="dark" disabled><svg><use href="#copyicon"/></svg><span>コピー</span></button></div></div>
+<div class="bottom"><span id="count">0 文字</span><div class="tools"><button class="quiet" id="refine" hidden>AIで整える</button><button class="quiet" id="clear" disabled aria-label="文章をクリア" title="文章をクリア"><svg><use href="#trash"/></svg></button><button class="quiet" id="undo" hidden>元に戻す</button><button id="copy" class="dark" disabled><svg><use href="#copyicon"/></svg><span>コピー</span></button></div></div>
 </section>
 <div class="control">
 <div id="waves" aria-hidden="true"></div>
@@ -34,12 +34,22 @@
 <div id="hint"><kbd>左 Alt</kbd> で開始・確定</div>
 <div class="note" id="note" aria-live="polite">この画面で確定し、コピーして使いたい場所に貼り付けます。</div>
 </main>
-<footer><div id="version"><span>v1.1.0</span><button id="offline" title="更新を確認" aria-live="polite">初回の準備中</button></div><button id="about">プライバシー・ライセンス</button></footer>
+<footer><div id="version"><span>v1.2.0</span><button id="offline" title="更新を確認" aria-live="polite">初回の準備中</button></div><button id="about">プライバシー・ライセンス</button></footer>
 <dialog id="installHelp" aria-labelledby="installTitle">
 <div class="head"><h2 id="installTitle">PCにインストール</h2><button class="quiet exit" aria-label="閉じる">×</button></div>
 <div class="inside"><p>Windows の Edge または Chrome でこのページを開きます。アドレスバー右端のアプリのアイコンから「インストール」を選んでください。</p>
 <p>Edge では右上の「…」から「その他のツール」→「アプリ」も確認できます。すでに追加済みなら、スタートで「pomu Voice」を検索してください。</p>
 <p>このアプリを手前にして左Altで入力します。他のアプリでは文章を貼り付けて使えます。</p></div></dialog>
+<dialog id="polish" aria-labelledby="polishTitle">
+<div class="head"><h2 id="polishTitle">AIで整える</h2><button class="quiet exit" aria-label="閉じる">×</button></div>
+<div class="inside">
+<p id="aiHelp" role="status"></p>
+<section id="comparison" hidden>
+<h3>元の文章</h3><div class="draft" id="source"></div>
+<h3>整えた文章</h3><div class="draft" id="proposal"></div>
+</section>
+<div class="actions"><button id="keep" class="quiet">元のまま</button><button id="generate" class="dark">候補を作る</button><button id="apply" class="dark" hidden>この文章を使う</button></div>
+</div></dialog>
 <dialog id="dictionary" aria-labelledby="wordsTitle">
 <div class="head"><h2 id="wordsTitle">単語辞書</h2><button class="quiet exit" aria-label="閉じる"><svg><use href="#close"/></svg></button></div>
 <div class="inside">
@@ -52,15 +62,18 @@
 </form>
 <div class="row heading"><span>読み方</span><span>表示する文字</span></div>
 <div id="items"></div>
-<p id="dictNote">行を選ぶと編集できます。辞書はこのブラウザに保存されます。</p></div></dialog>
+<p id="dictNote">このブラウザのプロファイル専用です。行を選ぶと編集できます。</p></div></dialog>
 <dialog id="settings" aria-labelledby="settingsTitle"><div class="head"><h2 id="settingsTitle">入力設定</h2><button class="quiet exit" aria-label="閉じる"><svg><use href="#close"/></svg></button></div>
 <div class="inside"><label>マイク<select id="microphones"><option value="">既定のマイク</option></select></label><p>初回は音声入力の開始時にマイクの利用を許可してください。許可後にマイクを選べます。</p>
-<label class="check"><input type="checkbox" id="fillers" checked>「えーっと」「あー」「そのー」を省く</label>
+<label class="check"><input type="checkbox" id="fillers" checked>「んーっと」「んー、そうだな」などを省く</label>
+<label class="check"><input type="checkbox" id="punctuation" checked>文末に「。」や「？」を補う</label>
 <label class="check"><input type="checkbox" id="autocopy">確定したら文章全体をコピーする</label>
+<p id="aiAvailability">日本語の端末内AIに対応したPC版Chromeでは、入力後に「AIで整える」を使えます。</p>
 <p>ブラウザ版の左Altは、この画面が手前にあるときに使えます。他のアプリへは貼り付けてください。</p>
 </div></dialog>
 <dialog id="licenses" aria-labelledby="policyTitle"><div class="head"><h2 id="policyTitle">プライバシー・ライセンス</h2><button class="quiet exit" aria-label="閉じる"><svg><use href="#close"/></svg></button></div>
 <div class="inside"><p>初回の取得と更新の確認にはGitHub Pagesに接続します。音声認識はこの端末で行います。音声や文章を外部に送信せず、録音ファイルや入力履歴は作りません。文章は画面を閉じる前にコピーしてください。</p>
+<p>「AIで整える」は対応環境でのみ使えます。初回はブラウザが追加のAIモデルをダウンロードする場合があります。文章は端末で処理し、辞書の一覧をAIに渡しません。候補の生成に使うのは入力欄の文章だけです。</p>
 <p>単語辞書と設定はブラウザ内に保存します。使用するブラウザやブラウザのプロファイルを変えると、設定が引き継がれないことがあります。コピーした文章には、Windowsのクリップボード履歴や同期設定が適用されます。</p>
 <details><summary>使用しているソフトウェアと利用条件</summary><pre>pomu Voice • ブラウザ版
 無料でダウンロードしてお使いいただけます。

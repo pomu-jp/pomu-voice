@@ -84,3 +84,10 @@ nav #install:hover:enabled{background:#35373d}
 @media(display-mode:standalone){#install{display:none}}
 @media(max-width:550px){#install svg{display:none}nav #install{font-size:.78rem}nav #dict{font-size:.78rem}footer{gap:4px;flex-wrap:wrap}#version{gap:6px}footer button{font-size:.75rem}}
 @media(max-width:399px){header{flex-wrap:wrap;gap:10px}header img{width:100px}#dict svg{display:none}nav{gap:4px}}
+
+#polish{width:min(580px,94vw)}
+#polish h3{font-size:.9rem;margin:14px 0 6px}
+.draft{white-space:pre-wrap;overflow-wrap:anywhere;max-height:21svh;overflow:auto;line-height:1.7;background:#f4f4f6;padding:13px;border-radius:10px}
+#refine{font-weight:600;color:#474955}
+.bottom,.tools{flex-wrap:wrap;gap:5px}
+@media(max-width:530px){#refine,#clear{padding:9px 6px}.bottom{padding-block:8px}#refine{font-size:.84rem}}

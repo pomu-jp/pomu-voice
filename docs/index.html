@@ -1,0 +1,361 @@
+<!doctype html><html lang="ja"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-eval' blob: data:; worker-src 'self' blob:; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' data: blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/png;base64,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"><title>pomu Voice</title>
+<link rel="stylesheet" href="./site.css"><link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#f1f1f3"><meta name="description" content="左Altで話して、もう一度押して確定。日本語の音声入力をこのPC内で。">
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+<symbol id="book" viewBox="0 0 24 24"><path d="M5 19V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0 0 4h12M10 3v7l2.5-2 2.5 2V3M18 17v4"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></symbol>
+<symbol id="copyicon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></symbol>
+<symbol id="trash" viewBox="0 0 24 24"><path d="M4 6h16M9 6V3h6v3M6 6l1 14q0 1 1 1h8q1 0 1-1l1-14M10 10v7M14 10v7"/></symbol>
+<symbol id="pencil" viewBox="0 0 24 24"><path d="M4 16L16 4q1-1 2 0l2 2q1 1 0 2L8 20l-5 1zM14 6l4 4"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><circle cx="16" cy="17" r="3"/><path d="M3 7h2m6 0h10M3 17h10m6 0h2"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+</svg>
+<header>
+<img src="./brand.png" alt="pomu Voice" width="133" height="28">
+<nav><button id="install" class="dark"><svg><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span>インストール</span></button><button id="dict" class="quiet"><svg><use href="#book"/></svg>単語辞書</button>
+<button class="quiet" id="prefs" aria-label="入力設定" title="入力設定"><svg><use href="#sliders"/></svg></button></nav>
+</header>
+<main>
+<section class="top"><h1>音声入力</h1><span class="secure"><svg><use href="#lock"/></svg>このPCで処理</span></section>
+<section class="sheet">
+<div class="editbar"><span id="status" role="status">準備中…</span><span id="clock">00:00</span></div>
+<textarea id="pad" aria-label="音声入力した文章" placeholder="話した言葉が、ここに表示されます。" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+<div class="bottom"><span id="count">0 文字</span><div class="tools"><button class="quiet" id="clear" disabled aria-label="文章をクリア" title="文章をクリア"><svg><use href="#trash"/></svg></button><button class="quiet" id="undo" hidden>元に戻す</button><button id="copy" class="dark" disabled><svg><use href="#copyicon"/></svg><span>コピー</span></button></div></div>
+</section>
+<div class="control">
+<div id="waves" aria-hidden="true"></div>
+<button id="toggle" disabled aria-label="音声入力を開始"><svg><use href="#mic"/></svg><span></span></button>
+</div>
+<div id="hint"><kbd>左 Alt</kbd> で開始・確定</div>
+<div class="note" id="note" aria-live="polite">この画面で確定し、コピーして使いたい場所に貼り付けます。</div>
+</main>
+<footer><div id="version"><span>v1.1.0</span><button id="offline" title="更新を確認" aria-live="polite">初回の準備中</button></div><button id="about">プライバシー・ライセンス</button></footer>
+<dialog id="installHelp" aria-labelledby="installTitle">
+<div class="head"><h2 id="installTitle">PCにインストール</h2><button class="quiet exit" aria-label="閉じる">×</button></div>
+<div class="inside"><p>Windows の Edge または Chrome でこのページを開きます。アドレスバー右端のアプリのアイコンから「インストール」を選んでください。</p>
+<p>Edge では右上の「…」から「その他のツール」→「アプリ」も確認できます。すでに追加済みなら、スタートで「pomu Voice」を検索してください。</p>
+<p>このアプリを手前にして左Altで入力します。他のアプリでは文章を貼り付けて使えます。</p></div></dialog>
+<dialog id="dictionary" aria-labelledby="wordsTitle">
+<div class="head"><h2 id="wordsTitle">単語辞書</h2><button class="quiet exit" aria-label="閉じる"><svg><use href="#close"/></svg></button></div>
+<div class="inside">
+<button id="add" class="dark">＋　単語・人名を追加</button>
+<form id="edit" hidden>
+<label>読み方<input id="reading" required maxlength="96" placeholder="やまだ はなこ" autocomplete="off"></label>
+<label>表示する文字<input id="spelling" required maxlength="96" placeholder="山田花子" autocomplete="off"></label>
+<div id="warning" role="alert"></div>
+<div class="actions"><button type="button" class="quiet" id="delete">削除</button><button type="button" class="quiet" id="cancel">キャンセル</button><button class="dark" id="save">登録</button></div>
+</form>
+<div class="row heading"><span>読み方</span><span>表示する文字</span></div>
+<div id="items"></div>
+<p id="dictNote">行を選ぶと編集できます。辞書はこのブラウザに保存されます。</p></div></dialog>
+<dialog id="settings" aria-labelledby="settingsTitle"><div class="head"><h2 id="settingsTitle">入力設定</h2><button class="quiet exit" aria-label="閉じる"><svg><use href="#close"/></svg></button></div>
+<div class="inside"><label>マイク<select id="microphones"><option value="">既定のマイク</option></select></label><p>初回は音声入力の開始時にマイクの利用を許可してください。許可後にマイクを選べます。</p>
+<label class="check"><input type="checkbox" id="fillers" checked>「えーっと」「あー」「そのー」を省く</label>
+<label class="check"><input type="checkbox" id="autocopy">確定したら文章全体をコピーする</label>
+<p>ブラウザ版の左Altは、この画面が手前にあるときに使えます。他のアプリへは貼り付けてください。</p>
+</div></dialog>
+<dialog id="licenses" aria-labelledby="policyTitle"><div class="head"><h2 id="policyTitle">プライバシー・ライセンス</h2><button class="quiet exit" aria-label="閉じる"><svg><use href="#close"/></svg></button></div>
+<div class="inside"><p>初回の取得と更新の確認にはGitHub Pagesに接続します。音声認識はこの端末で行います。音声や文章を外部に送信せず、録音ファイルや入力履歴は作りません。文章は画面を閉じる前にコピーしてください。</p>
+<p>単語辞書と設定はブラウザ内に保存します。使用するブラウザやブラウザのプロファイルを変えると、設定が引き継がれないことがあります。コピーした文章には、Windowsのクリップボード履歴や同期設定が適用されます。</p>
+<details><summary>使用しているソフトウェアと利用条件</summary><pre>pomu Voice • ブラウザ版
+無料でダウンロードしてお使いいただけます。
+pomuの名称・ロゴを他製品のブランドとして使用する権利は含みません。
+
+音声認識
+Vosk API, Alpha Cephei Inc. and contributors (Apache-2.0)
+https://github.com/alphacep/vosk-api
+vosk-browser 0.0.8, Ciaran O&#x27;Reilly (Apache-2.0)
+https://github.com/ccoreilly/vosk-browser
+Web Worker のモデル読み込みをメモリ内で完結するよう変更し、処理完了の識別子を追加。
+関数名生成をクロージャに変更。WebAssemblyの音声認識エンジンは変更していません。
+vosk-model-small-ja-0.22 (Apache-2.0)
+https://alphacephei.com/vosk/models
+モデルは無変更で格納形式のみ変更しています。
+
+読み方の照合
+MeCab IPADIC 2.7.0-20070801 の表記と読みの一部を抽出し、並べ替え、重複除去、文字コード変換を行いました。
+Copyright 2000, 2001, 2002, 2003 Nara Institute of Science and Technology.
+https://deb.debian.org/debian/pool/main/m/mecab-ipadic/
+末尾に元の利用条件を掲載しています。
+
+uuid 9.0.0
+The MIT License (MIT)
+Copyright (c) 2010-2020 Robert Kieffer and other contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      &quot;License&quot; shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      &quot;Legal Entity&quot; shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      &quot;control&quot; means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      &quot;You&quot; (or &quot;Your&quot;) shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      &quot;Source&quot; form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      &quot;Object&quot; form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      &quot;Work&quot; shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      &quot;Derivative Works&quot; shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      &quot;Contribution&quot; shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+
+      &quot;Contributor&quot; shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a &quot;NOTICE&quot; text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. this License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an &quot;AS IS&quot; BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+
+Copyright 2000, 2001, 2002, 2003 Nara Institute of Science
+and Technology.  All Rights Reserved.
+
+Use, reproduction, and distribution of this software is permitted.
+Any copy of this software, whether in its original form or modified,
+must include both the above copyright notice and the following
+paragraphs.
+
+Nara Institute of Science and Technology (NAIST),
+the copyright holders, disclaims all warranties with regard to this
+software, including all implied warranties of merchantability and
+fitness, in no event shall NAIST be liable for
+any special, indirect or consequential damages or any damages
+whatsoever resulting from loss of use, data or profits, whether in an
+action of contract, negligence or other tortuous action, arising out
+of or in connection with the use or performance of this software.
+
+A large portion of the dictionary entries
+originate from ICOT Free Software.  The following conditions for ICOT
+Free Software applies to the current dictionary as well.
+
+Each User may also freely distribute the Program, whether in its
+original form or modified, to any third party or parties, PROVIDED
+that the provisions of Section 3 (&quot;NO WARRANTY&quot;) will ALWAYS appear
+on, or be attached to, the Program, which is distributed substantially
+in the same form as set out herein and that such intended
+distribution, if actually made, will neither violate or otherwise
+contravene any of the laws and regulations of the countries having
+jurisdiction over the User or the intended distribution itself.
+
+NO WARRANTY
+
+The program was produced on an experimental basis in the course of the
+research and development conducted during the project and is provided
+to users as so produced on an experimental basis.  Accordingly, the
+program is provided without any warranty whatsoever, whether express,
+implied, statutory or otherwise.  The term &quot;warranty&quot; used herein
+includes, but is not limited to, any warranty of the quality,
+performance, merchantability and fitness for a particular purpose of
+the program and the nonexistence of any infringement or violation of
+any right of any third party.
+
+Each user of the program will agree and understand, and be deemed to
+have agreed and understood, that there is no warranty whatsoever for
+the program and, accordingly, the entire risk arising from or
+otherwise connected with the program is assumed by the user.
+
+Therefore, neither ICOT, the copyright holder, or any other
+organization that participated in or was otherwise related to the
+development of the program and their respective officials, directors,
+officers and other employees shall be held liable for any and all
+damages, including, without limitation, general, special, incidental
+and consequential damages, arising out of or otherwise in connection
+with the use or inability to use the program or any product, material
+or result produced or otherwise obtained by using the program,
+regardless of whether they have been advised of, or otherwise had
+knowledge of, the possibility of such damages at any time during the
+project or thereafter.  Each user will be deemed to have agreed to the
+foregoing by his or her commencement of use of the program.  The term
+&quot;use&quot; as used herein includes, but is not limited to, the use,
+modification, copying and distribution of the program and the
+production of secondary products from the program.
+
+In the case where the program, whether in its original form or
+modified, was distributed or delivered to or received by a user from
+any person, organization or entity other than ICOT, unless it makes or
+grants independently of ICOT any specific warranty to the user in
+writing, such person, organization or entity, will also be exempted
+from and not be held liable to the user for any such damages as noted
+above as far as the program is concerned.
+÷÷
+</pre></details></div></dialog>
+<noscript>JavaScriptに対応したEdgeまたはChromeで開いてください。</noscript>
+<script src="./app.js"></script>
+</body></html>
